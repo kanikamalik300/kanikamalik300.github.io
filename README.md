@@ -1,11 +1,21 @@
-# Kanika Malik - GitHub Pages site
+# Kanika Malik
 
-This clean static-site bundle is prepared for `https://kanikamalik300.github.io`.
+**Strategy and Transformation Specialist**
 
-## Publish
+Personal portfolio showcasing work across strategy, technology, and public policy, along with selected projects and professional experience.
 
-1. Create a repository named `kanikamalik300.github.io` under the `kanikamalik300` account.
-2. Push this folder's `main` branch to that repository.
-3. In **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/(root)`.
+## Portfolio
 
-The site is a single self-contained HTML page. The KSA research deck is not included; the page offers a request link instead.
+[Visit the live portfolio](https://kanikamalik300.github.io/)
+
+## Selected projects
+
+- **KSA unemployment policy research** - Research and analysis of unemployment strategies in Saudi Arabia and their implications for Abu Dhabi. The full presentation is available by request through the portfolio.
+- **Airbnb Athens dashboard** - An interactive data visualization exploring Airbnb listings in Athens, developed using AI-assisted coding tools. [View the dashboard](https://kanikamalik300-airbnbathens-dashboardapp-ayvv1k.streamlit.app/) | [View the source repository](https://github.com/kanikamalik300/AirbnbAthens)
+
+## Repository contents
+
+- `index.html` - The portfolio page, including its styling and embedded visual assets.
+- `.nojekyll` - GitHub Pages configuration marker.
+
+The site is delivered as a lightweight static page. Research materials and other source documents are not stored in this repository.
