@@ -1,0 +1,8 @@
+# Keep documents and separate image assets out of the public site repository
+*.pdf
+*.docx
+*.yaml
+*.yml
+*.jpg
+*.jpeg
+*.png
